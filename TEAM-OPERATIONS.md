@@ -18,7 +18,7 @@ Earlier logs through the 25 November prepublication check are preserved byte-for
 ## Previous cycle — completed 4 December
 Number Line Hops to 10 published through PR #14 as 5d4bc590a18b0f086fd7ee20a61d6a33098faa32. Pages run 47297225480 succeeded; homepage, sitemap, page, PDF and preview returned HTTP 200 and matched checked bytes; live desktop page visually inspected. Exact outcome retained at d1bbb8b1a29006eb2aea0916d095ab194f582488 on codex/cycle-2026-12-02-number-line-hops. Catalogue has 38 free packs. Do not republish it on retry.
 
-## Active cycle — 7 December, Day 3 final review passed; publication pending
+## Active cycle — 7 December, publication VERIFIED; cycle complete
 - Title: Sort by Two Rules: Shape and Size. Ages about 4–6. Readiness: sorts by shape and by size separately before combining them. Adult reads labels and records card letters; child points, with no independent reading, writing or cutting required.
 - Base main 5d4bc590a18b0f086fd7ee20a61d6a33098faa32. Fresh source/recent commits/branches/open PRs/rulesets inspected before changes: no open PRs, overlapping work, AGENTS.md (including workspace ancestors), custom workflows or rulesets found. Grok schedule remains unknown and was not altered.
 - Dedicated branch codex/cycle-2026-12-05-two-rule-sorting. Exact resource commit 96145b210ed228aff591a2267cef597e3d806d51. Retrieve the branch's latest record and verify hashes rather than restarting.
@@ -77,3 +77,10 @@ Add an explicit adult-response scoring key to the proposed fictional Hide Five w
 
 ## Business handoff — 5 December
 Fresh source/callable-tool review still finds no saved traffic report or included visitor/Search Console reporting tool; discovered providers remain uninstalled and were not activated. DNS/account verification unknown. Visits, downloads and sales remain unknown. Official Payhip pricing and Pages restrictions above were freshly opened and verified today. Existing walkthrough and scoring key are already concrete; retain until authorized testing/feedback rather than adding filler. No accounts, merchant terms, checkout, paid offers, external posts or outreach performed.
+
+## Publication outcome — 7 December, COMPLETE
+PR #15 merged checked head f760200f78a714587bfab193971780c4b3972a33 as 8342b00c0137f6e13339ea1baf57686646912f86. Immediately before merge, main remained 5d4bc590a18b0f086fd7ee20a61d6a33098faa32; only PR #15 open, clean mergeable state, unprotected main, no rulesets and zero configured check/status contexts (aggregate pending had zero statuses, not a running required check). No competing change observed. No force push.
+
+Existing Pages run 47782681996 completed successfully: https://github.com/shiju28306/homeschool-hub/actions/runs/47782681996 . Public GETs returned HTTP 200 and exact checked bytes for homepage (70,682 bytes), sitemap (6,766), pack page (3,565), PDF (49,108) and preview (22,153). PDF SHA256 36c988935d1e1d9eb3178433fd51666b9a09036afb60fa5f4e008c219a783e8f and preview 5fb2533236fdad2f532050c4f6452294ad8f8a4d54d555b3d3819297e3606586 unchanged. Live desktop page opened and visually inspected with correct title, age guidance, parent instructions, preview and download link. Live resource: https://shiju28306.github.io/homeschool-hub/packs/two-rule-sorting.html .
+
+Catalogue now has 39 free packs. Required publication checks passed; no unresolved publication blocker. Mobile layout not separately tested. This outcome is retained on the cycle branch only, avoiding an extra deployment. Do not republish this resource on retry. Begin a new Day 1 cycle on the next scheduled run after fresh source/history/PR/overlap inspection; recurring work remains active. No extra-cost service, billing controls, tracking, commercial offer, external message or Grok schedule change.
